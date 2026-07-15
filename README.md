@@ -1,8 +1,12 @@
-# Vibe Stock Intelligence Copilot 📈
+# Vibe Trading: AI Trading Agent Running Offline Securely 📈
 
-A clean, beginner-friendly quantitative analysis dashboard using **Vibe-Trading v0.1.11** integrations, real-time yfinance metrics, 50/200 SMA trend charts, and a local Ollama model (`gemma4-no-think`) for generating day-to-day stock intelligence reports.
+Watch the walkthrough video: **[Vibe Trading: AI Trading Agent Running Offline Securely (YouTube)](https://youtu.be/BNusMWuyVQw)**
 
-This project is built as a **65-line single-file codebase** (`app.py`), integrating real-time price monitoring and streaming the `vibe-trading` CLI research agent directly to your browser.
+---
+
+A clean, beginner-friendly quantitative analysis dashboard using **Vibe-Trading v0.1.11** integrations, real-time yfinance metrics, 50/200 SMA trend charts, and a local Ollama model (`gemma4-e2b`) for generating day-to-day stock intelligence reports.
+
+This project is built as a single-file codebase (`app.py`), integrating real-time price monitoring and streaming the `vibe-trading` CLI research agent directly to your browser.
 
 ---
 
